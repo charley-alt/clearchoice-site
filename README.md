@@ -7,3 +7,5 @@ Static site for clearchoiceutilities.co.uk, hosted on Cloudflare Pages (project 
 - Every push to `main` deploys automatically.
 
 The contact form sends through FormSubmit to info@clearchoiceutilities.co.uk (the first enquiry triggers a one-time activation email to that inbox).
+
+Pushes to `main` auto-deploy via the Cloudflare Workers and Pages GitHub app (repo access granted 17 Dec 2026).
