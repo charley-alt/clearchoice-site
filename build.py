@@ -194,9 +194,9 @@ HOME = f'''
       <h2>Three simple steps to better utility deals</h2>
     </div>
     <ol class="steps">
-      <li class="step"><span class="step-num">1</span><h3>Tell us your needs</h3><p>Fill in a short enquiry form or give us a call. We'll ask a few questions about your current setup and what you're looking for.</p></li>
-      <li class="step"><span class="step-num">2</span><h3>We compare the market</h3><p>Our team searches the whole market on your behalf to identify the most competitive deals available for your circumstances.</p></li>
-      <li class="step"><span class="step-num">3</span><h3>You switch</h3><p>We manage the entire switching process for you. There's no disruption to your supply.</p></li>
+      <li class="step"><span class="step-num">Step 1</span><h3>Tell us your needs</h3><p>Fill in a short enquiry form or give us a call. We'll ask a few questions about your current setup and what you're looking for.</p></li>
+      <li class="step"><span class="step-num">Step 2</span><h3>We compare the market</h3><p>Our team searches the whole market on your behalf to identify the most competitive deals available for your circumstances.</p></li>
+      <li class="step"><span class="step-num">Step 3</span><h3>You switch</h3><p>We manage the entire switching process for you. There's no disruption to your supply.</p></li>
     </ol>
   </div>
 </section>
@@ -384,9 +384,9 @@ CONSULTANCY = phero("Consultancy services", "Independent utility consultancy for
       <h2>A clear process from first call to ongoing support</h2>
     </div>
     <ol class="steps">
-      <li class="step"><span class="step-num">1</span><h3>Discovery</h3><p>We learn about your project, locations, timescales and current or planned utility arrangements.</p></li>
-      <li class="step"><span class="step-num">2</span><h3>Review &amp; recommendations</h3><p>We assess requirements, costs and risks, and set out clear options with the savings and timings for each.</p></li>
-      <li class="step"><span class="step-num">3</span><h3>Delivery &amp; ongoing support</h3><p>We manage applications, contracts and suppliers for you, then keep monitoring bills and performance.</p></li>
+      <li class="step"><span class="step-num">Step 1</span><h3>Discovery</h3><p>We learn about your project, locations, timescales and current or planned utility arrangements.</p></li>
+      <li class="step"><span class="step-num">Step 2</span><h3>Review &amp; recommendations</h3><p>We assess requirements, costs and risks, and set out clear options with the savings and timings for each.</p></li>
+      <li class="step"><span class="step-num">Step 3</span><h3>Delivery &amp; ongoing support</h3><p>We manage applications, contracts and suppliers for you, then keep monitoring bills and performance.</p></li>
     </ol>
   </div>
 </section>

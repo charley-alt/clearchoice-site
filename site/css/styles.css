@@ -116,6 +116,7 @@ h1,h2{text-wrap:balance}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:step;list-style:none;margin:0;padding:0}
 .step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-top:3px solid var(--lime);border-radius:var(--radius);padding:34px 30px;backdrop-filter:blur(4px)}
 .step-num{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--lime);color:var(--navy);font-weight:700;font-size:1.15rem;margin-bottom:20px}
+.step .step-num{display:inline-flex;width:auto;height:auto;border-radius:999px;padding:.4em 1.05em;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
 .step h3{color:var(--lime)}
 .step p{color:rgba(255,255,255,.85);margin:0}
 @media (max-width:860px){.steps{grid-template-columns:1fr}}
