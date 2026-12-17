@@ -201,7 +201,7 @@ HOME = f'''
   </div>
 </section>
 
-<section class="section" id="about">
+<section class="section section-white" id="about">
   <div class="container about">
     <div class="about-copy">
       <span class="eyebrow">About us</span>
@@ -344,7 +344,7 @@ CONSULTANCY = phero("Consultancy services", "Independent utility consultancy for
   </div>
 </section>
 
-<section class="section" style="background:#fff;border-block:1px solid var(--line)">
+<section class="section section-white">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">What we do</span>
